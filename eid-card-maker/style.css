@@ -1,0 +1,528 @@
+
+/* Basic website styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f3ed;
+    color: #173d2d;
+}
+
+/* Website header */
+header {
+    text-align: center;
+    background: #073e2d;
+    color: white;
+    padding: 40px 20px;
+    border-top: 6px solid #ce1126;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+header h2 {
+    font-size: 30px;
+    color: #dfc28b;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 14px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+/* Main website layout */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* White sections */
+.controls,
+.preview {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-bottom: 25px;
+}
+
+h3 {
+    margin: 25px 0 15px;
+}
+
+/* Name input */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #007c40;
+    box-shadow: 0 0 0 3px #d9eee3;
+}
+
+/* Design selection */
+.designs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.design {
+    min-height: 110px;
+    padding: 12px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.design:hover {
+    transform: translateY(-5px);
+}
+
+.design:focus {
+    outline: 3px solid #b89a60;
+    outline-offset: 3px;
+}
+
+.design1 {
+    background: #07563a;
+    color: white;
+}
+
+.design2 {
+    background: #171717;
+    color: #dfbd76;
+}
+
+.design3 {
+    background: #e8d1ac;
+    color: #63442a;
+}
+
+/* Greeting card preview */
+.preview {
+    text-align: center;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #eeeeee;
+    border-radius: 12px;
+}
+
+/* Download button */
+.download {
+    width: 100%;
+    background: #07563a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download:hover {
+    background: #003d27;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #666666;
+    font-size: 14px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        margin: 15px auto;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    .controls,
+    .preview {
+        padding: 20px;
+    }
+
+    .design {
+        font-size: 12px;
+        min-height: 90px;
+        padding: 8px;
+    }
+}
+
+/* Basic website styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f3ed;
+    color: #173d2d;
+}
+
+/* Website header */
+header {
+    text-align: center;
+    background: #073e2d;
+    color: white;
+    padding: 40px 20px;
+    border-top: 6px solid #ce1126;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+header h2 {
+    font-size: 30px;
+    color: #dfc28b;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 14px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+/* Main website layout */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* White sections */
+.controls,
+.preview {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-bottom: 25px;
+}
+
+h3 {
+    margin: 25px 0 15px;
+}
+
+/* Name input */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #007c40;
+    box-shadow: 0 0 0 3px #d9eee3;
+}
+
+/* Design selection */
+.designs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.design {
+    min-height: 110px;
+    padding: 12px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.design:hover {
+    transform: translateY(-5px);
+}
+
+.design:focus {
+    outline: 3px solid #b89a60;
+    outline-offset: 3px;
+}
+
+.design1 {
+    background: #07563a;
+    color: white;
+}
+
+.design2 {
+    background: #171717;
+    color: #dfbd76;
+}
+
+.design3 {
+    background: #e8d1ac;
+    color: #63442a;
+}
+
+/* Greeting card preview */
+.preview {
+    text-align: center;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #eeeeee;
+    border-radius: 12px;
+}
+
+/* Download button */
+.download {
+    width: 100%;
+    background: #07563a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download:hover {
+    background: #003d27;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #666666;
+    font-size: 14px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        margin: 15px auto;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    .controls,
+    .preview {
+        padding: 20px;
+    }
+
+    .design {
+        font-size: 12px;
+        min-height: 90px;
+        padding: 8px;
+    }
+}
+.design.active {
+    border: 3px solid #c49b45;
+    box-shadow: 0 0 0 3px #e8d8b5;
+    transform: translateY(-3px);
+}
+
+/* Greeting card design thumbnails */
+
+.design {
+    aspect-ratio: 1 / 1;
+    min-height: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 10px 5px;
+    color: white;
+    font-size: 12px;
+    border-radius: 12px;
+    text-shadow: 0 2px 5px black;
+}
+
+/* National Pride */
+.design1 {
+    background-image:
+        linear-gradient(transparent 55%, rgba(0,0,0,0.85)),
+        url("images/national-pride.png");
+}
+
+/* Golden Emirates */
+.design2 {
+    background-image:
+        linear-gradient(transparent 55%, rgba(0,0,0,0.85)),
+        url("images/golden-emirates.png");
+}
+
+/* Emirati Heritage */
+.design3 {
+    background-image:
+        linear-gradient(transparent 55%, rgba(0,0,0,0.85)),
+        url("images/emirati-heritage.png");
+}
+
+/* Selected design */
+.design.active {
+    border: 3px solid #c49b45;
+    box-shadow: 0 0 0 3px #e8d8b5;
+}
+
+/* Mobile design buttons */
+@media (max-width: 768px) {
+    .design {
+        font-size: 10px;
+        padding: 8px 3px;
+    }
+}
+header {
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+header h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.container {
+    margin: 20px auto;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 11px;
+    }
+}
+/* Prevent horizontal scrolling */
+html, body {
+    max-width: 100%;
+}
+
+.controls, .preview {
+    min-width: 0;
+}
+
+.design {
+    min-width: 0;
+    width: 100%;
+}
+
+/* Phone layout */
+@media (max-width: 480px) {
+
+    .container {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 12px;
+        gap: 15px;
+    }
+
+    .controls, .preview {
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    .controls h2, .preview h2 {
+        font-size: 20px;
+    }
+
+    .designs {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .design {
+        font-size: 10px;
+    }
+
+    canvas {
+        width: 100%;
+        height: auto;
+    }
+
+    .download {
+        font-size: 15px;
+        padding: 15px;
+    }
+}

@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etihad Wishes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <p>UNITED ARAB EMIRATES · 2 DECEMBER</p>
+        <h1>Etihad Wishes</h1>
+        <h2 lang="ar" dir="rtl">عيد الاتحاد</h2>
+        <p>Celebrate Unity. Share Your Wishes.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="controls">
+
+            <h2>Create Your Greeting Card</h2>
+
+            <label for="name">Enter your name</label>
+            <input type="text" id="name"
+                placeholder="Type your name here"
+                maxlength="40">
+
+            <h3>Choose Your Design</h3>
+
+            <div class="designs">
+
+                <button class="design design1"
+                    onclick="changeDesign(1)">
+                    National Pride
+                </button>
+
+                <button class="design design2"
+                    onclick="changeDesign(2)">
+                    Golden Emirates
+                </button>
+
+                <button class="design design3"
+                    onclick="changeDesign(3)">
+                    Emirati Heritage
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="preview">
+
+            <h2>Your Card Preview</h2>
+
+            <canvas id="cardCanvas"
+                width="1080" height="1080">
+            </canvas>
+
+            <button class="download"
+                onclick="downloadCard()">
+                Download PNG
+            </button>
+
+        </section>
+
+    </main>
+
+      <footer>
+        <p>Made with love for the UAE 🇦🇪</p>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
